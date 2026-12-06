@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg[binary]
+pgvector
+python-dotenv
+ollama
+torch
+numpy
+sentence-transformers
+pymupdf
+python-pptx
+python-docx
+pillow
+pyjwt
+bcrypt
