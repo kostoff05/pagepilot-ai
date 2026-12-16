@@ -7,6 +7,7 @@ import ollama
 from app.database import get_db
 from app.auth import router as auth_router
 from app.notebooks import router as notebooks_router
+from app.sources import router as sources_router
 
 app = FastAPI(
     title="PagePilot AI API",
@@ -24,6 +25,7 @@ app.add_middleware(
 
 app.include_router(auth_router)
 app.include_router(notebooks_router)
+app.include_router(sources_router)
 
 @app.get("/api/health")
 def health_check(db: Session = Depends(get_db)):
